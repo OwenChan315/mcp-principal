@@ -1,0 +1,61 @@
+{
+  "name": "mcp-principal",
+  "version": "0.1.0",
+  "description": "Principal-level authorization for MCP servers: resolve who is calling, filter tools, enforce calls, audit decisions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Owen Chan (https://github.com/OwenChan315)",
+  "homepage": "https://github.com/OwenChan315/mcp-principal#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OwenChan315/mcp-principal.git"
+  },
+  "bugs": {
+    "url": "https://github.com/OwenChan315/mcp-principal/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "authorization",
+    "rbac",
+    "ai-agents",
+    "security"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx --test test/policy.test.ts test/gate.test.ts test/mcp.test.ts test/sdk.test.ts",
+    "demo": "tsx examples/demo.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@modelcontextprotocol/sdk": "^1.20.0"
+  },
+  "peerDependenciesMeta": {
+    "@modelcontextprotocol/sdk": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
