@@ -26,6 +26,12 @@ The gate decides on the server, before the business handler runs. The tool list 
 npm install github:OwenChan315/mcp-principal
 ```
 
+No npm account is needed — that installs straight from GitHub. A prebuilt tarball is attached to the [v0.1.0 release](https://github.com/OwenChan315/mcp-principal/releases/tag/v0.1.0):
+
+```bash
+npm install https://github.com/OwenChan315/mcp-principal/releases/download/v0.1.0/mcp-principal-0.1.0.tgz
+```
+
 Requires Node.js 20 or later. `@modelcontextprotocol/sdk` is an optional peer dependency: the core has no runtime dependencies; you only need the SDK to use `createPrincipalToolkit` with a real MCP server.
 
 ## Quick start
